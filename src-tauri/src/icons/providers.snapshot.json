@@ -68,6 +68,14 @@
         "branch": "main"
       },
       {
+        "name": "Lambda Cloud",
+        "href": "https://lambda-provider.stackql.io/",
+        "icon": "/img/providers/lambda/favicon.ico",
+        "deployedBy": "github",
+        "repo": "stackql-registry/stackql-provider-lambda",
+        "branch": "main"
+      },
+      {
         "name": "AWS Cloud Control",
         "href": "https://awscc-provider.stackql.io/",
         "icon": "/img/providers/aws/favicon.ico",
@@ -230,10 +238,10 @@
       },
       {
         "name": "Google Gemini",
-        "href": "https://gemeni-provider.stackql.io/",
-        "icon": "/img/providers/gemeni/favicon.png",
+        "href": "https://gemini-provider.stackql.io/",
+        "icon": "/img/providers/gemini/favicon.png",
         "deployedBy": "github",
-        "repo": "stackql-registry/stackql-provider-gemeni",
+        "repo": "stackql-registry/stackql-provider-gemini",
         "branch": "main"
       },
       {
@@ -281,6 +289,14 @@
         "icon": "/img/providers/gitlab/favicon.ico",
         "deployedBy": "github",
         "repo": "stackql-registry/stackql-provider-gitlab",
+        "branch": "main"
+      },
+      {
+        "name": "Jira",
+        "href": "https://jira-provider.stackql.io/",
+        "icon": "/img/providers/jira/favicon.ico",
+        "deployedBy": "github",
+        "repo": "stackql-registry/stackql-provider-jira",
         "branch": "main"
       },
       {

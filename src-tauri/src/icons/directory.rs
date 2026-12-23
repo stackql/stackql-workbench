@@ -320,7 +320,7 @@ mod tests {
         let dir = Directory::parse(SNAPSHOT).unwrap();
         assert!(dir.len() >= 30, "only {} providers", dir.len());
         for provider in [
-            "aws", "google", "azure", "github", "homebrew", "k8s", "okta",
+            "aws", "google", "azure", "github", "homebrew", "k8s", "okta", "gemini",
         ] {
             assert!(dir.lookup(provider).is_some(), "{provider} missing");
         }
